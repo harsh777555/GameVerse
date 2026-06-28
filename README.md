@@ -35,4 +35,3 @@ GameVerse is a full-stack web application built for discovering, browsing, and m
 
 ---
 
-## 📁 Project Structure
